@@ -1,7 +1,7 @@
 ---
 title: "Why We Built EdTech InnoHub"
 excerpt: "Education shouldn't stop at knowledge. Here's the gap we're trying to close, and how we're going about it."
-author: "Deborah Ajah"
+author: "Edtech Editorial"
 publishDate: 2026-09-08
 tags: ["Announcement", "Education"]
 ---
