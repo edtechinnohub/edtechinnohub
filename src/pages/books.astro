@@ -3,12 +3,17 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import BookCard from '../components/BookCard.astro';
 import { getCollection } from 'astro:content';
 
-const books = (await getCollection('books')).sort(
+const allBooks = (await getCollection('books')).sort(
   (a, b) => b.data.publishDate.valueOf() - a.data.publishDate.valueOf()
+);
+
+const books = allBooks.filter(
+  (book, index, self) =>
+    index === self.findIndex((b) => b.data.title.trim().toLowerCase() === book.data.title.trim().toLowerCase())
 );
 ---
 
-<BaseLayout title="Books" description="Curriculum-aligned educational books from EdTech InnoHub.">
+<BaseLayout title="Books" description="Educational books from EdTech InnoHub.">
   <section class="max-w-6xl mx-auto px-6 pt-16 pb-10">
     <p class="text-sm font-semibold text-green mb-4">Educational publishing</p>
     <h1 class="text-4xl md:text-5xl font-extrabold leading-tight max-w-2xl">Books</h1>
