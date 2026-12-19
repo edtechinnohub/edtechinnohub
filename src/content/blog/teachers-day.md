@@ -1,3 +1,11 @@
+---
+title: "Happy Teachers' Day"
+excerpt: "Celebrating the dedication, creativity, and impact of teachers shaping the next generation of learners."
+author: "EdTech InnoHub Team"
+publishDate: 2026-10-05
+tags: ["Teachers", "Education"]
+---
+
 # The Pygmalion Pedagogy: How Great Leaders Call Out Hidden Potential
 
 At our core, we believe that true innovation happens when human capability is met with unwavering opportunity. Across our initiatives in **education, technology, research, and social impact**, we constantly see that the greatest breakthrough is not a piece of software or a dataset, but the unlocked potential of a person who was once counted out.
